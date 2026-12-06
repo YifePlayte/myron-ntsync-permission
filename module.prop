@@ -1,0 +1,6 @@
+id=ntsync_myron_perm
+name=NTSync Permission (myron)
+version=1.0
+versionCode=1
+author=YifePlayte
+description=Controlled access to /dev/ntsync on Xiaomi myron (K90 Pro Max): chmod 666, keep ntsync_device label, allow untrusted_app_34/untrusted_app_all/shell and the 13 NTSYNC ioctls.
